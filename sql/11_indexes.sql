@@ -1,0 +1,1 @@
+-- Indexes will be added after fact/dimension tables and query patterns are known.

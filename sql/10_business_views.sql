@@ -1,0 +1,1 @@
+-- Power BI and API views will be defined here after the warehouse model is created.

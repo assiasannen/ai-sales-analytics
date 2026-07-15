@@ -1,0 +1,2 @@
+-- Conceptual future fact table. Create after grain and measures are confirmed.
+-- warehouse.fact_sales.

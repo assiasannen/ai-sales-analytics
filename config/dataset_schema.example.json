@@ -1,0 +1,12 @@
+{
+  "dataset_name": "replace_after_dataset_selection",
+  "source_file": "data/raw/dataset.csv",
+  "sheet_name": null,
+  "required_columns": [],
+  "date_columns": [],
+  "numeric_columns": [],
+  "categorical_columns": [],
+  "identifier_columns": [],
+  "sensitive_columns": [],
+  "target_column": null
+}

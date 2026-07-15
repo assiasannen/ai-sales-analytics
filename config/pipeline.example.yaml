@@ -1,0 +1,7 @@
+pipeline_name: ai_sales_generic_ingestion
+source_file: data/raw/dataset.csv
+sheet_name: null
+raw_schema: raw
+raw_table: replace_after_dataset_selection_raw
+if_exists: append
+dry_run: true

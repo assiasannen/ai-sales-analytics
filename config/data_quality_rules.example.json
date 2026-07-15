@@ -1,0 +1,9 @@
+{
+  "required_columns": [],
+  "not_null_columns": [],
+  "unique_columns": [],
+  "minimum_values": {},
+  "maximum_values": {},
+  "allowed_values": {},
+  "date_rules": {}
+}

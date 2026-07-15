@@ -1,0 +1,2 @@
+-- Generic checks can be added once raw and staging tables exist.
+-- Examples: row counts, null rates, duplicate keys, date range checks.

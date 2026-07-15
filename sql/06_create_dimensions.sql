@@ -1,0 +1,3 @@
+-- Conceptual future dimensions. Create only after column mapping is confirmed.
+-- warehouse.dim_date, warehouse.dim_customer, warehouse.dim_product,
+-- warehouse.dim_location, warehouse.dim_channel.

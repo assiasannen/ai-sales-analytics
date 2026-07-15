@@ -1,0 +1,2 @@
+-- Raw dataset tables are created after a Kaggle dataset is selected.
+-- Keep one table per raw source file, loaded by etl/load.py with safe identifiers.

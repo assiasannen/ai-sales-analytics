@@ -1,0 +1,2 @@
+-- Staging tables will normalize raw columns after dataset inspection.
+-- No business columns are assumed in this first version.

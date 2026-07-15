@@ -1,0 +1,41 @@
+[project]
+name = "ai-sales-analytics"
+version = "0.1.0"
+description = "Generic AI sales analytics platform scaffold for ETL, ELT, BI, ML, and AI insights."
+requires-python = ">=3.11"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*.py" = ["E402"]
+"notebooks/*.ipynb" = ["F401", "I001"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_configs = true
+ignore_missing_imports = true
+no_implicit_optional = true
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.coverage.run]
+branch = true
+source = ["etl", "ai", "api"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
